@@ -21,6 +21,7 @@ Install "ReportHtml" on the ScriptRunner server
 
 ### Copy New-ADReport.ps1 to your ScriptMgr folder
 `[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
 Invoke-WebRequest -Uri https://raw.githubusercontent.com/HeikoBrenn/ScriptRunner/master/scripts/New-ADReport.ps1 -OutFile C:\programdata\scriptrunner\scriptmgr\test\_New-ADReport.ps1
 `
 
