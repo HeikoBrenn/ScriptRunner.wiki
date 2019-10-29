@@ -4,11 +4,11 @@
 
 ### Install PowerShell module "ReportHtml" 
 Install "ReportHtml" on the ScriptRunner server
+
 `Install-module reporthtml`
-Install-module reporthtml
 
 ### Make sure Remote Access Management Tools" are installed
-Get-WindowsFeature -name rsat-remoteaccess* |Install-WindowsFeature 
+`Get-WindowsFeature -name rsat-remoteaccess* |Install-WindowsFeature`
 
 ### Make sure Remote Access Management Tools" are installed
 Get-WindowsFeature -name rsat-remoteaccess* |Install-WindowsFeature 
