@@ -24,7 +24,9 @@ Install "ReportHtml" on the ScriptRunner server
 
 `Invoke-WebRequest -Uri https://raw.githubusercontent.com/HeikoBrenn/ScriptRunner/master/scripts/New-ADReport.ps1 -OutFile C:\programdata\scriptrunner\scriptmgr\test\New-ADReport.ps1`
 
-
+### Create a ScriptRunner Action
+Modify $ReportSavePath and $ReportBaseUri according to your infrastructure
+![](https://github.com/HeikoBrenn/ScriptRunner/blob/master/images/ADReport1.png)
 
 ### [string]ResultEmail: 
 Recipient email addresses (comma separated list). Only the ResultMessage will be sent to this address. 
