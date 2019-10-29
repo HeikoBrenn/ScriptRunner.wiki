@@ -1,6 +1,6 @@
 # Here I show you how you can use the ReportHtml module from [Bradley Wyatt](https://github.com/bwya77) to generate reports with ScriptRunner
 
-## Step-by-Step
+## Step-by-Step Guide
 
 ### Install PowerShell module "ReportHtml" 
 Install "ReportHtml" on the ScriptRunner server
@@ -18,6 +18,10 @@ Install "ReportHtml" on the ScriptRunner server
 
 ### Create a new virtual directory in IIS
 `New-WebVirtualDirectory -Site "Default Web Site\scriptrunner" -Name Report -PhysicalPath c:\programdata\scriptrunner\reports`
+
+### Copy New-ADReport.ps1 to your ScriptMgr folder
+`New-WebVirtualDirectory -Site "Default Web Site\scriptrunner" -Name Report -PhysicalPath c:\programdata\scriptrunner\reports`
+
 
 ### [string]ResultEmail: 
 Recipient email addresses (comma separated list). Only the ResultMessage will be sent to this address. 
