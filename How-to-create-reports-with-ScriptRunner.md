@@ -26,43 +26,11 @@ Install "ReportHtml" on the ScriptRunner server
 
 ### Create a ScriptRunner Action
 Modify $ReportSavePath and $ReportBaseUri according to your infrastructure
+
 ![](https://github.com/HeikoBrenn/ScriptRunner/blob/master/images/ADReport1.png)
 
-### [string]ResultEmail: 
-Recipient email addresses (comma separated list). Only the ResultMessage will be sent to this address. 
+### Run the ScriptRunner Action in the DelegateApp
+The URL of the new report will be displayed as the result message
 
-### [ArrayList]ResultList: 
-A scripted query must specify this list of string values. The list is associated with the corresponding action parameter. 
-
-### [ArrayList]ResultList2: 
-A scripted query can specify this optional list of display names. The list appears as drop-down list for the associated action parameter. 
-
-### [string]ResultMessage: 
-This message will show in the reports, and in the immediate result window of the Delegate and Self-Service App. 
-
-### [string]ResultObjectJSON: 
-The script can now provide (simple) structured result data by writing a (small) JSON string to $SRXEnv.ResultObjectJSON. 
-ScriptRunner will provide this JSON string in the OutSerializedPSObjects report field, for post-processing by the caller of the Web Service Connector. 
-
-### [DateTime]SRXStarted: 
-The timestamp of the start of the script execution. (readonly) 
-
-### [string]SRXStartedBy: 
-The user account that requested the execution of the script. (readonly) 
-
-### [string]SRXStartedIP: 
-IP address of the client that sent the request to perform the script execution. (readonly) 
-
-### [string]SRXStartedVia: 
-Name of the application that started the execution of the script. (readonly) 
-
-### [string]SRXDisplayName: 
-Name of the ScriptRunner Actions that started the script. (readonly) 
-
-
-## Example
-
-Example 1
-
-
+![](https://github.com/HeikoBrenn/ScriptRunner/blob/master/images/ADReport2.png)
  
