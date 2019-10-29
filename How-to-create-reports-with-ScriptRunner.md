@@ -14,8 +14,8 @@ Install "ReportHtml" on the ScriptRunner server
 `New-Item -Path "C:\programdata\ScriptRunner" -Name "Reports" -ItemType "directory"`
 
 ### Create a symbolic link in the ScriptRunner WebApps folder
-mklink /d Report c:\programdata\scriptrunner\report
-`New-Item -Path "C:\programdata\ScriptRunner" -Name "Reports" -ItemType "directory"`
+
+`New-Item -ItemType SymbolicLink -Path "Reports" -Target "C:\ProgramData\ScriptRunner\reports"`
 
 
 In this example we are going to use the ReportHtml module If you have an SMTP server available, the ScriptRunner service can send you email notifications containing execution reports, on error or on success. 
