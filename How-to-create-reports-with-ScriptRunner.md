@@ -24,6 +24,8 @@ Install "ReportHtml" on the ScriptRunner server
 
 `Invoke-WebRequest -Uri https://raw.githubusercontent.com/HeikoBrenn/ScriptRunner/master/scripts/New-ADReport.ps1 -OutFile C:\programdata\scriptrunner\scriptmgr\test\New-ADReport.ps1`
 
+The script can be found at: https://github.com/HeikoBrenn/ScriptRunner/blob/master/scripts/New-ADReport.ps1
+
 ### Create a ScriptRunner Action
 Modify $ReportSavePath and $ReportBaseUri according to your infrastructure
 
