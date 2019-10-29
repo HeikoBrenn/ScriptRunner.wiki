@@ -1,4 +1,4 @@
-# Here I show you how you can generate reports with ScriptRunner
+# Here I show you how you can use the ReportHtml module from [Bradley Wyatt](https://github.com/bwya77) to generate reports with ScriptRunner
 
 ## Step-by-Step
 
