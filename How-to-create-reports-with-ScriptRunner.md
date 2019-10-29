@@ -19,8 +19,6 @@ Install "ReportHtml" on the ScriptRunner server
 ### Create a new virtual directory in IIS
 `New-WebVirtualDirectory -Site "Default Web Site\scriptrunner" -Name Report -PhysicalPath c:\programdata\scriptrunner\reports`
 
- reports, on error or on success. 
-Recipient email address (comma separated list). The full action report will be sent to this address. 
 
 ### [string]ResultEmail: 
 Recipient email addresses (comma separated list). Only the ResultMessage will be sent to this address. 
