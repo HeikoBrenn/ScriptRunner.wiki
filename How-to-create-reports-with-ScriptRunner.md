@@ -7,11 +7,16 @@ Install "ReportHtml" on the ScriptRunner server
 
 `Install-module reporthtml`
 
-### Make sure Remote Access Management Tools" are installed
+### Make sure "Remote Access Management Tools" are installed
 `Get-WindowsFeature -name rsat-remoteaccess* |Install-WindowsFeature`
 
-### Make sure Remote Access Management Tools" are installed
-Get-WindowsFeature -name rsat-remoteaccess* |Install-WindowsFeature 
+### Create a folder for the reports 
+`New-Item -Path "C:\programdata\ScriptRunner" -Name "Reports" -ItemType "directory"`
+
+### Create a symbolic link in the ScriptRunner WebApps folder
+mklink /d Report c:\programdata\scriptrunner\report
+`New-Item -Path "C:\programdata\ScriptRunner" -Name "Reports" -ItemType "directory"`
+
 
 In this example we are going to use the ReportHtml module If you have an SMTP server available, the ScriptRunner service can send you email notifications containing execution reports, on error or on success. 
 Recipient email address (comma separated list). The full action report will be sent to this address. 
