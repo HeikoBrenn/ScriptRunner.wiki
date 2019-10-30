@@ -13,11 +13,8 @@ Install "ReportHtml" on the ScriptRunner server
 ### Create a folder for the reports 
 `New-Item -Path "C:\programdata\ScriptRunner" -Name "Reports" -ItemType "directory"`
 
-### Create a symbolic link in the ScriptRunner WebApps folder
-`New-Item -ItemType SymbolicLink -Path "Reports" -Target "C:\ProgramData\ScriptRunner\reports"`
-
 ### Create a new virtual directory in IIS
-`New-WebVirtualDirectory -Site "Default Web Site\scriptrunner" -Name Report -PhysicalPath c:\programdata\scriptrunner\reports`
+`New-WebVirtualDirectory -Site "Default Web Site\scriptrunner" -Name reports -PhysicalPath c:\programdata\scriptrunner\reports`
 
 ### Copy New-ADReport.ps1 to your ScriptMgr folder
 `[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12`
