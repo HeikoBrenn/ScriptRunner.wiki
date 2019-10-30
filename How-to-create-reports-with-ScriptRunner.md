@@ -1,4 +1,4 @@
-# Generate reports with the ReportHtml module from [MQuickenden](https://github.com/mquickenden) and ScriptRunner
+# Generate reports with the ReportHtml module from [Matthew Quickenden](https://github.com/mquickenden) and ScriptRunner
 
 ## Step-by-Step Guide
 
