@@ -1,3 +1,9 @@
+# Context
+If you install ScriptRunner 2020R3 or higher the default language is "english".
+However, if you update from an older version the default language might still be "deutsch".
+
+# Solution
+
 The language settings for the ScriptRunner Portal are configured in 
 **C:\Program Files\ScriptRunner\WebApps\Portal\app.json**.
 
