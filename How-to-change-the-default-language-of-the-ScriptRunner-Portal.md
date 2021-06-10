@@ -1,10 +1,10 @@
 # Context
 With ScriptRunner 2020R3 we introduced the new ScriptRunner Portal. It offers not only a new and modern design, but also comes with additional functionality. Step by step we are going to add new options to the new ScriptRunner Portal.
 
-The ScriptRunner Actions: </br></br>
+The ScriptRunner Actions: <br /><br />
 ![](https://github.com/HeikoBrenn/ScriptRunner/blob/master/images/ScriptRunner_Portal_Actions.png)
 
-The ScriptRunner Efficiency Dashboard:
+The ScriptRunner Efficiency Dashboard:<br /><br />
 ![](https://github.com/HeikoBrenn/ScriptRunner/blob/master/images/ScriptRunner_Portal_Dashboard.png)
 
 
