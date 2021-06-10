@@ -9,7 +9,8 @@ The ScriptRunner Efficiency Dashboard:<br /><br />
 
 
 You can starting using the ScriptRunner Portal via _"**yourservername.net/scriptrunner/portal**"_.
- 
+
+# Issue
 If you install ScriptRunner 2020R3 or higher the default language is "english".
 However, if you update from an older version the default language might still be "deutsch".
 
