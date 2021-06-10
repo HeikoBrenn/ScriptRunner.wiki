@@ -1,6 +1,11 @@
 # Context
 With ScriptRunner 2020R3 we introduced the new ScriptRunner Portal. It offers not only a new and modern design, but also comes with additional functionality. Step by step we are going to add new options to the new ScriptRunner Portal.
 
+![](https://github.com/HeikoBrenn/ScriptRunner/blob/master/images/ScriptRunner_Portal_Actions.png)
+
+![](https://github.com/HeikoBrenn/ScriptRunner/blob/master/images/ScriptRunner_Portal_Dashboard.png)
+
+
 You can starting using the ScriptRunner Portal via _"**yourservername.net/scriptrunner/portal**"_.
  
 If you install ScriptRunner 2020R3 or higher the default language is "english".
